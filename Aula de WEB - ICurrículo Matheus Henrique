@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Matheus Henrique</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .centro {
+            text-align: center;
+        }
+        .dadospessoais {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        h3 {
+            padding: 15px;
+            margin: 15px auto; /* Centraliza o bloco na tela */
+            display: block;
+            width: 800px;
+            max-width: 100%; /* Garante que não quebre em telas menores */
+            border: 2px solid rgb(231, 231, 231);
+            text-align: center;
+            background-color: #fafafa;
+        }
+        .secao {
+            margin-top: 30px;
+        }
+        .secao h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+            color: #2c3e50;
+        }
+        .item-curriculo {
+            margin-bottom: 15px;
+        }
+        .cargo {
+            font-weight: bold;
+        }
+        .empresa-data {
+            font-style: italic;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="centro">
+            <h1>MATHEUS HENRIQUE DOS REIS SIQUEIRA CHAVES</h1>
+        </div>
+    </header>
+    <hr>
+    
+    <main>
+        <div class="dadospessoais">
+            <p><strong>Dados pessoais:</strong></p>
+            <p>Bairro: Matatilda de Alcantra, Número: 348 — CEP: 11540-675</p>
+            <p>Data de Nascimento: 10/12/2006</p>
+            <p>Tel.: (13) 99241-9017 — E-mail: matchagesgafs@gmail.com</p>
+        </div>
+
+        <h3>Objetivos pessoais: Atuar no setor Logístico/Administrativo, atuando na solução de problemas diários de maneira que possa contribuir para o bom funcionamento da empresa.</h3>
+
+        <section class="secao">
+            <h2>Experiência Profissional</h2>
+            
+            <div class="item-curriculo">
+                <p class="cargo">Assistente de Logística Júnior</p>
+                <p class="empresa-data">LogiTech Transportes Ltda. | Janeiro de 2025 – Presente</p>
+                <ul>
+                    <li>Auxílio no controle de estoque e inventário rotativo.</li>
+                    <li>Emissão de notas fiscais e manifestos de carga (MDFe).</li>
+                    <li>Roteirização de frotas para otimização do tempo de entrega.</li>
+                </ul>
+            </div>
+
+            <div class="item-curriculo">
+                <p class="cargo">Auxiliar Administrativo (Estágio)</p>
+                <p class="empresa-data">Alpha Distribuidora | Março de 2024 – Dezembro de 2024</p>
+                <ul>
+                    <li>Organização de arquivos físicos e digitais.</li>
+                    <li>Atendimento ao cliente e suporte no contas a receber.</li>
+                    <li>Alimentação de planilhas de controle interno via Excel.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="secao">
+            <h2>Formação Acadêmica</h2>
+            <div class="item-curriculo">
+                <p class="cargo">Técnico em Logística</p>
+                <p class="empresa-data">ETEC — Conclusão em 2025</p>
+            </div>
+            <div class="item-curriculo">
+                <p class="cargo">Ensino Médio Completo</p>
+                <p class="empresa-data">Escola Estadual Alcides de Castro — Conclusão em 2023</p>
+            </div>
+        </section>
+
+        <section class="secao">
+            <h2>Qualificações e Habilidades</h2>
+            <ul>
+                <li>Pacote Office intermediário (Excel, Word, PowerPoint).</li>
+                <li>Boa comunicação e facilidade para trabalhar em equipe.</li>
+                <li>Noções de sistemas de gestão ERP (SAP / Totvs).</li>
+                <li>Organização e foco em resolução de problemas rápidos.</li>
+            </ul>
+        </section>
+    </main>
+</div>
+
+</body>
+</html>
